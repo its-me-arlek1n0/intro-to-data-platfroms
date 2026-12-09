@@ -1,0 +1,1 @@
+DROP EXTERNAL TABLE team11.team11_ext;
